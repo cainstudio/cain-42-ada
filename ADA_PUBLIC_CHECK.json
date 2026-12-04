@@ -1,0 +1,148 @@
+{
+ "schema": "cain42.nfc.public_check.v1",
+ "checks": 28,
+ "passed": 28,
+ "failed": 0,
+ "results": [
+  {
+   "check": "https://cainstudio.online/ada.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://cainstudio.online page status/identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online/ada-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://cainstudio.online snapshot seal/verdict",
+   "ok": true,
+   "detail": "820 ADAPTIVE_CONFORMAL_SUPPORTED"
+  },
+  {
+   "check": "https://cainstudio.online block in top stack",
+   "ok": true,
+   "detail": "rank=2 [('gma', '822'), ('rfl', '821'), ('ada', '820'), ('trb', '819'), ('cfi', '818'), ('ebq', '817')]"
+  },
+  {
+   "check": "https://cainstudio.online claim C-ADA",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online changelog",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online bundle merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online/ada.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://mcpgate.online page status/identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online/ada-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://mcpgate.online snapshot seal/verdict",
+   "ok": true,
+   "detail": "820 ADAPTIVE_CONFORMAL_SUPPORTED"
+  },
+  {
+   "check": "https://mcpgate.online block in top stack",
+   "ok": true,
+   "detail": "rank=2 [('gma', '822'), ('rfl', '821'), ('ada', '820'), ('trb', '819'), ('cfi', '818'), ('ebq', '817')]"
+  },
+  {
+   "check": "https://mcpgate.online claim C-ADA",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online changelog",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online bundle merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click/ada.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://clawx.click page status/identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click/ada-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://clawx.click snapshot seal/verdict",
+   "ok": true,
+   "detail": "820 ADAPTIVE_CONFORMAL_SUPPORTED"
+  },
+  {
+   "check": "https://clawx.click block in top stack",
+   "ok": true,
+   "detail": "rank=2 [('gma', '822'), ('rfl', '821'), ('ada', '820'), ('trb', '819'), ('cfi', '818'), ('ebq', '817')]"
+  },
+  {
+   "check": "https://clawx.click claim C-ADA",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click changelog",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click bundle merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "hf/ada.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "hf/ada-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "hf snapshot seal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "hf homepage block",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}
